@@ -1,0 +1,40 @@
+
+.color{
+    display: block;
+    text-align: center;
+}
+.heading{
+    color: black;
+    display: block;
+}
+.Btn{
+    display: inline-block;
+    align-items: center;
+    justify-content: center;
+
+
+}
+#blue{
+    margin: 10px;
+    height: 35px;
+    width: 70px;
+    border-radius: 20%;
+    background-color: blue;
+    border-color: blue;
+}
+#green {
+    margin: 10px;
+    height: 35px;
+    width: 70px;
+    border-radius: 20%;
+    background-color: green;
+    border-color: green;
+}
+#yellow {
+    margin: 10px;
+    height: 35px;
+    width: 70px;
+    border-radius: 20%;
+    background-color:yellow;
+    border-color: yellow;
+}
